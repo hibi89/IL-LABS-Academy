@@ -1,0 +1,6 @@
+ZIP을 모두 풀고 폴더 사본에서 작업합니다. 원본은 복구용으로 보관합니다.
+Windows에서 해당 폴더의 주소 표시줄에 powershell을 입력하고 Enter를 누르세요.
+py -3.11 check.py
+준비 완료를 확인하세요. py 대신 Python 3.11 이상의 python 명령을 사용해도 됩니다.
+index.html에서 입력·계산을 연습한 적이 없어도 됩니다. 아래 명령으로 sales.py를 실행합니다. 처음에는 파일 읽기 성공 안내와 함께 멈춥니다. 수정 후에는 터미널에 찍힌 result_ 폴더에서 report.html을 엽니다.
+py -3.11 sales.py

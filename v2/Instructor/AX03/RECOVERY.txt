@@ -1,0 +1,8 @@
+예시 응답으로 전환할 때 학생 사본에 site/rule.js 파일만 같은 경로에 복사하세요. 앞서 작성한 파일은 다른 이름으로 보관하세요.
+site/index.html을 열고 site/rule.js만 편집하세요. 아래 명령을 한 줄씩 실행합니다. V0와 V1은 각 build가 출력한 v_로 시작하는 실제 이름으로 바꾸세요.
+수정 전   py -3.11 release.py build
+수정 후   py -3.11 release.py build
+배포       py -3.11 release.py serve V1
+브라우저에서 http://127.0.0.1:8765/ 열기 → 시험 → 터미널에서 Ctrl+C
+복구       py -3.11 release.py serve V0
+같은 주소에서 Ctrl+F5 → 연결 안내 확인 → Ctrl+C → V1 다시 배포 → 검증 → Ctrl+C

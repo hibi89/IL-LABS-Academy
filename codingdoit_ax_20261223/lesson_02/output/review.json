@@ -1,0 +1,55 @@
+{
+  "summary": [
+    {
+      "channel": "마켓B",
+      "gross_krw": 150000,
+      "refund_krw": 150000,
+      "net_krw": 0
+    },
+    {
+      "channel": "마켓C",
+      "gross_krw": 160000,
+      "refund_krw": 0,
+      "net_krw": 160000
+    },
+    {
+      "channel": "자사몰",
+      "gross_krw": 400000,
+      "refund_krw": 30000,
+      "net_krw": 370000
+    }
+  ],
+  "issues": [
+    {
+      "type": "conflicting_order",
+      "key": [
+        "마켓B",
+        "B201"
+      ],
+      "amounts": [
+        90000,
+        95000
+      ]
+    },
+    {
+      "type": "invalid_refund",
+      "row": 8,
+      "reason": "금액은 0 이상의 원 단위 정수여야 합니다."
+    },
+    {
+      "type": "unknown_or_quarantined_order",
+      "refund_id": "R005"
+    },
+    {
+      "type": "over_refund",
+      "key": [
+        "마켓C",
+        "C300"
+      ],
+      "amount": 120000
+    }
+  ],
+  "removed_order_duplicates": 1,
+  "removed_refund_duplicates": 1,
+  "status": "REVIEW_REQUIRED"
+}

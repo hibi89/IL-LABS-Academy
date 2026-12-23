@@ -1,0 +1,4 @@
+﻿lesson,lesson_price_krw,student_fee_krw,student_payment_krw,mentor_service_fee_krw,payout_2026_krw,payout_2027_krw,incremental_cash_cost_assumption_krw,recurring_work_hours_assumption,labor_value_assumption_per_hour_krw,economic_residual_2027_krw
+01,30000,1350,31350,2250,26834,27140,0,2,20000,-12860
+02,120000,5400,125400,9000,107337,108558,0,5.5,20000,-1442
+03,140000,6300,146300,10500,125227,126651,0,6,20000,6651

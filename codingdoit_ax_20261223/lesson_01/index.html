@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>입고·반품 차액 실습</title>
+<style>body{font:18px/1.6 system-ui;max-width:650px;margin:40px auto;padding:20px;color:#17324d}label{display:block;margin:15px 0}input,button{font:inherit;padding:8px}input{max-width:180px}output{display:block;margin-top:25px;background:#edf5fa;padding:18px}small{display:block}</style>
+<h1>반품했는데 왜 더 청구됐을까요?</h1><p>가상 데이터로 계산 원리와 오류 처리를 연습합니다.</p>
+<form id="form"><label>총 입고 수량 <input name="received" type="number" value="100" min="0" step="1" required></label>
+<label>반품 수량 <input name="returned" type="number" value="5" min="0" step="1" required></label>
+<label>청구 수량 <input name="billed" type="number" value="100" min="0" step="1" required></label>
+<label>개당 단가(원) <input name="price" type="number" value="24000" min="0" step="1" required></label>
+<button>차액 확인</button></form><output id="result" aria-live="polite">계산 전입니다.</output>
+<small>양수: 순입고보다 많이 청구 · 음수: 적게 청구 · 0: 일치. 세금·할인·단가 변경은 제외한 교육 예제입니다.</small>
+<script src="starter.js"></script>
+<script>
+document.querySelector('#form').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.currentTarget;
+ try {const r=compare(...['received','returned','billed','price'].map(k=>Number(f.elements[k].value)));
+ document.querySelector('#result').textContent=`순입고 ${r.net}개 / 차액 ${r.difference.toLocaleString('ko-KR')}원`;
+ } catch(err){document.querySelector('#result').textContent=err.message;}
+});
+</script></html>

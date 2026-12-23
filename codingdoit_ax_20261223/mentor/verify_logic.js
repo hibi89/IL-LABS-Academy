@@ -1,0 +1,11 @@
+const assert = require('node:assert/strict');
+const { compare } = require('../lesson_01/logic.js');
+assert.deepEqual(compare(100, 0, 100, 24000), {net:100, difference:0});
+assert.deepEqual(compare(100, 5, 100, 24000), {net:95, difference:120000});
+assert.deepEqual(compare(100, 10, 100, 24000), {net:90, difference:240000});
+assert.equal(compare(100, 0, 90, 24000).difference, -240000);
+assert.throws(()=>compare(100, 101, 100, 24000));
+assert.throws(()=>compare(100, -1, 100, 24000));
+assert.throws(()=>compare(100, 0.5, 100, 24000));
+assert.throws(()=>compare(0, 0, Number.MAX_SAFE_INTEGER, 2));
+console.log('PASS: JavaScript 정상·경계·오류 8개 확인');

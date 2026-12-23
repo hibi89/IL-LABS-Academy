@@ -1,0 +1,15 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>반품 차액 확인</title><style>*{box-sizing:border-box}body{font:17px/1.55 'Malgun Gothic',sans-serif;margin:0;background:#f1f5fa;color:#142d47}main{max-width:850px;padding:28px;margin:auto}header{color:#14655e;font-size:14px;font-weight:bold;letter-spacing:2px}h1{font-size:32px;letter-spacing:-1px;margin:14px 0}article{background:white;padding:24px;border-top:4px solid #16746e}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}input,button{display:block;width:100%;font:inherit;border:1px solid #9badc2;padding:11px;margin-top:6px;border-radius:5px}button{background:#184875;color:white;cursor:pointer}output{display:block;padding:18px;margin-top:18px;background:#e2f6f1;color:#075e54;font-weight:bold;white-space:pre-line}table{width:100%;border-collapse:collapse}td,th{text-align:right;padding:10px;border-bottom:1px solid #dae3e9}td:first-child,th:first-child{text-align:left}small{display:block;margin-top:18px;color:#50617a}p{margin:10px 0 18px}</style><main><header>IL LABS　 /　 AX 01</header><h1>반품 차액 확인</h1><p>입고 내역과 청구서를 비교해 보세요.</p><article><form id="form"><label>총 입고 수량 <input name="received" type="number" value="100" min="0" step="1" required></label>
+<label>반품 수량 <input name="returned" type="number" value="5" min="0" step="1" required></label>
+<label>청구 수량 <input name="billed" type="number" value="100" min="0" step="1" required></label>
+<label>개당 단가(원) <input name="price" type="number" value="24000" min="0" step="1" required></label>
+<button>차액 확인</button></form><output id="result" aria-live="polite">수량을 확인하고 차액 확인을 누르세요.</output>
+<small>양수: 순입고보다 많이 청구 · 음수: 적게 청구 · 0: 일치. 세금·할인·단가 변경은 제외한 교육 예제입니다.</small>
+<script src="rule.js"></script>
+<script>
+document.querySelector('#form').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.currentTarget;
+ try {const r=compare(...['received','returned','billed','price'].map(k=>Number(f.elements[k].value)));
+ document.querySelector('#result').textContent=`순입고 ${r.net}개 / 차액 ${r.difference.toLocaleString('ko-KR')}원`;
+ } catch(err){document.querySelector('#result').textContent=err.message;}
+});
+</script></article><small>가상 자료로 연습하는 수업용 도구입니다.</small></main></html>
