@@ -1,5 +1,13 @@
 # IL LABS Academy
 
+## 처음부터 배우는 AI 시스템 아키텍처
+
+[첫 실습과 집필 안내](START_HERE.md) · [12단원 120강 설계서](IL_LABS_Academy_AI_Systems_Architecture_120.md)
+
+주문서에서 사라진 9천 원을 추적하는 과제로 시작해 20개 지점의 정산과 규정 검색 시스템을 설계하고 심사한다. 현재 자료는 강별 본문 범위, 실습, 통과 기준과 설계 질문을 담은 집필용 설계서다.
+
+## 기존 온라인 레슨
+
 코딩두잇 온라인 1대1 수업 3종 · 2026-12-23 KST · 비공개 강사 보관용
 
 [코덱스 인계문](HANDOFF.md) · [강의 교안](v2/Instructor/Teaching_Guide.pdf) · [수업 슬라이드](slides/IL_LABS_AX.pptx) · [수업 운영안](v2/Instructor/Operations/Plan.txt)
