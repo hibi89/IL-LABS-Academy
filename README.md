@@ -1,3 +1,5 @@
+> **SMAX² 연계 설계 전용 브랜치** · [아카데미 상세 설계와 인계 기준](docs/smax/DESIGN.md) · [운영진 로직도](https://github.com/hibi89/SMAX/blob/ops/square/docs/square/OPERATIONS.md)
+
 # IL LABS Academy
 
 ## 처음부터 배우는 AI 시스템 아키텍처
